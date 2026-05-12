@@ -9,4 +9,4 @@ Tien_lai = tien_goc * (lai_suat / 100) * 1
 tong_tien = tien_goc + Tien_lai
 
 print("Tiền lãi sau 12 tháng:", format(Tien_lai, ",.0f"), "VND")
-print("Tổng tiền nhận được:", format(tong_tien, ",.0f"), "")
+print("Tổng tiền nhận được:", format(tong_tien, ",.0f"), "VND")
